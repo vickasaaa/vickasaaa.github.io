@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Blog - Muhammad Vicky</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Personal Blog </a>
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#posts">Posts</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+      <button class="burger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Welcome To My Personal Blog</h1>
+          <p>Inspired by Giselle’s calm elegance and creative spirit, this blog is my little corner to share thoughts, feelings, and moments that shape who I am.
+It’s a space to be honest, gentle, and real — just like the energy Giselle brings to the stage.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#posts">Recent Posts</a>
+            <a class="btn ghost" href="#about">About me</a>
+          </div>
+        </div>
+
+        <div class="hero-image" aria-hidden="true">
+          <div class="card mock-post">
+            <div class="meta">What About This Personal Blog</div>
+            <h3>Tujuan Dari Blog Ini</h3>
+            <p>Blog ini dibuat sebagai media pembelajaran sekaligus sarana berbagi pengetahuan tentang basis data. Tujuannya adalah membantu pembaca mengenal konsep dasar, fungsi, serta penerapan basis data dalam berbagai sistem, 
+              sehingga dapat meningkatkan wawasan dan kemampuan dalam bidang teknologi informasi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post Section -->
+    <section id="posts" class="container posts-section">
+      <div class="grid">
+
+        <!-- Artikel 1 -->
+
+    <!-- Post Card -->
+<a href="#modal1" class="post-link">
+  <article class="post-card">
+    <img src="Giselle.jpeg" alt="thumbnail">
+    <div class="post-body">
+      <h3>Harapan Saya Di MK Basis Data </h3>
+      <p class="excerpt">
+        Apa Harapan Saya Untuk Mata Kuliah Basis Data?
+      </p>
+      <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+    </div>
+  </article>
+</a>
+
+<!-- Modal -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Harapan Saya Di MK Basis Data</h2>
+    <p>
+      Saya berharap pada mata kuliah Basis Data dapat memahami konsep dasar,
+      mampu merancang struktur database dengan baik, dan bisa mengimplementasikannya
+      ke dalam proyek nyata.
+    </p>
+  </div>
+</div>
+
+
+        <!-- Artikel 2 -->
+         
+        <a href="#modal2" class="post-link">
+  <article class="post-card">
+    <img src="Aeri.jpeg" alt="thumbnail">
+    <div class="post-body">
+      <h3>Basis Data</h3>
+      <p class="excerpt">
+        Apa Sih Itu Basis Data?
+      </p>
+      <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+    </div>
+  </article>
+</a>
+
+<!-- Modal -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Apa Sih Itu Basis Data?</h2>
+    <p>
+      Basis data (database) adalah sekumpulan data yang terorganisir, disimpan, dan dikelola secara sistematis sehingga mudah diakses, dikelola, dan diperbarui. Data di sini bisa berupa teks, angka, gambar, atau informasi lain yang saling berhubungan.
+
+Contohnya: data mahasiswa di kampus, data pelanggan di toko online, atau data transaksi di bank.
+    </p>
+  </div>
+</div>
+        <!-- <article class="post-card">
+          <img src="Aeri.jpeg" alt="thumbnail">
+          <div class="post-body">
+            <h3>Basis Data</h3>
+            <p class="excerpt">
+              Apa Sih Itu Basis Data?
+            </p>
+            <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+          </div>
+        </article> -->
+
+        <!-- Artikel 3 -->
+         <a href="#modal3" class="post-link">
+  <article class="post-card">
+    <img src="giselle (1).jpeg" alt="thumbnail">
+    <div class="post-body">
+      <h3>Conceptual DB </h3>
+      <p class="excerpt">
+        Apa Itu Konseptual DB?
+      </p>
+      <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+    </div>
+  </article>
+</a>
+
+<!-- Modal -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Apa Itu Konseptual DB?</h2>
+    <p>
+      Konseptual database atau perancangan konseptual basis data adalah tahap awal dalam perancangan basis data yang berfokus pada gambaran logis dari data dan hubungan antar data tanpa memikirkan detail teknis penyimpanan atau implementasi di DBMS.
+
+Jadi, pada tahap konseptual ini kita hanya mendefinisikan:
+    </p>
+    <p>
+Entitas (obyek utama yang akan disimpan datanya, misalnya Mahasiswa, Dosen, Mata Kuliah)
+</p>
+<p>
+Atribut (informasi yang dimiliki entitas, misalnya Mahasiswa punya NIM, Nama, Tanggal Lahir)
+</p>
+<p>
+Relasi (hubungan antar entitas, misalnya Mahasiswa mengambil Mata Kuliah, Dosen mengajar Mata Kuliah)
+    </p>
+  </div>
+</div>
+
+        <!-- <article class="post-card">
+          <img src="giselle (1).jpeg" alt="thumbnail">
+          <div class="post-body">
+            <h3>Conceptual DB</h3>
+            <p class="excerpt">
+              Apa Itu Konseptual DB?
+            </p>
+            <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+          </div>
+        </article> -->
+
+        <!-- Artikel 4 -->
+         <a href="#modal4" class="post-link">
+  <article class="post-card">
+    <img src="download (1).jpeg" alt="thumbnail">
+    <div class="post-body">
+      <h3>Physical Model</h3>
+      <p class="excerpt">
+        Apa Itu Physical Model?
+      </p>
+      <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+    </div>
+  </article>
+</a>
+
+<!-- Modal -->
+<div id="modal4" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h2>Apa Itu Physical Model?</h2>
+    <p>
+      Physical model dalam basis data adalah representasi detail dari desain database yang sudah siap untuk diimplementasikan pada sistem manajemen basis data (DBMS) tertentu.
+</p>
+Kalau sebelumnya ada Conceptual Model (gambaran umum entitas dan hubungan) dan Logical Model (struktur tabel, atribut, kunci, tanpa tergantung DBMS), maka Physical Model adalah tahap paling teknis.
+<p>
+</p>
+  </div>
+</div>
+        <!-- <article class="post-card">
+          <img src="my.jpeg" alt="thumbnail">
+          <div class="post-body">
+            <h3>Physical Model</h3>
+            <p class="excerpt">
+              Apa Itu Physical Model?
+            </p>
+            <div class="post-meta">By <strong>Vickasaaa</strong> • Sep 28, 2025</div>
+          </div>
+        </article> -->
+
+        <!-- Sidebar -->
+      </body>
+    </main>
+    
+    <footer class="footer">
+  <aside class="sidebar">
+    <div class="widget">
+  <h4>Tentang Saya</h4>
+    <div class="footer-container">
+    <div class="footer-profile">
+      <img src="download.jpeg" alt="Foto Profil" class="footer-avatar">
+      <div class="footer-info">
+        <h3>Muhammad Vicky</h3>
+        <p>Personal Blog</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Muhammad Vicky. All Rights Reserved.</p>
+      <nav class="footer-nav">
+        <a href="#">Home</a> | 
+        <a href="#">Profile</a>
+      </nav>
+    </div>
+  </div>
+</footer>
